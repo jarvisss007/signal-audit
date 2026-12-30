@@ -60,7 +60,7 @@ flowchart LR
 | Owner | Me | Gave the go-ahead before the registration; decides what follows a result |
 | Reporter | One-page PDF/PNG card, conclusions first | Numbers printed with their intervals; exploratory lines labelled as such |
 
-I built this loop with Claude Code over the past few months for **the Firm**, my paper-only research operation, where tests are
+I built this loop with Claude Code over the past few months for the Firm, where tests are
 pre-registered and counted in a trial ledger. It never trades; nothing here is a trading product or advice.
 
 ## Timeline (Pacific time)
