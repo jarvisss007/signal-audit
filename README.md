@@ -3,9 +3,10 @@
 [![ci](https://github.com/jarvisss007/signal-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/jarvisss007/signal-audit/actions/workflows/ci.yml)
 
 **A trading indicator its user trusted, tested by AI agents under rules they could not bend, ending in an honest "no".**
-This repo is the case study and the reusable part of the machinery: a scorer, a placebo gate, a freeze check and an
-append-only trial ledger that run on any OHLCV + signal CSV, plus an [MCP server](#use-it-from-an-ai-agent-mcp) that
-hands the same loop to any AI agent as tools it can call but cannot bend.
+The test ran inside Leo's Trading Firm, my paper-trading research operation (no real money), called "the Firm" in the
+rest of this README. This repo is the case study and the reusable part of the machinery: a scorer, a placebo gate, a
+freeze check and an append-only trial ledger that run on any OHLCV + signal CSV, plus an
+[MCP server](#use-it-from-an-ai-agent-mcp) that hands the same loop to any AI agent as tools it can call but cannot bend.
 
 **It runs live at [signal-audit.onrender.com](https://signal-audit.onrender.com), where any agent can try to cheat it:**
 `claude mcp add --transport http signal-audit https://signal-audit.onrender.com/mcp`.
